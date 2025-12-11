@@ -1,0 +1,11 @@
+const router = require('express').Router();
+const ctrl = require('../controllers/adminController');
+router.post('/courts', ctrl.createCourt);
+router.get('/courts', ctrl.listCourts);
+router.post('/equipment', ctrl.createEquipment);
+router.get('/equipment', ctrl.listEquipment);
+router.post('/coaches', ctrl.createCoach);
+router.get('/coaches', ctrl.listCoaches);
+router.post('/pricing-rules', ctrl.createPricingRule);
+router.get('/pricing-rules', ctrl.listPricingRules);
+module.exports = router;
